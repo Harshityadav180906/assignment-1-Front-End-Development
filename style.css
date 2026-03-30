@@ -1,0 +1,111 @@
+body{
+    background-color: darkgrey;
+}
+.box{
+    display: flex;
+    gap: 40px;
+}
+.box1{
+    border: 2px solid rebeccapurple;
+    display:flex;
+    flex-direction: column;
+    padding: 20px;
+    width: 30%;
+    height: 400px;
+    border-radius: 10px;
+    background-color: lightblue;
+    box-shadow: 10px 10px 10px;
+}
+.input_area{
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+}
+#event_title{
+    height: 40px;
+    width:400px;
+    border-radius: 10px;
+
+}
+#event_date{
+    height: 40px;
+    width:400px;
+    border-radius: 10px;
+    
+}
+#category{
+    height: 40px;
+    width:400px;
+    border-radius: 10px;
+
+}
+#description{
+    height: 80px;
+    width:395px;
+    border-radius: 10px;
+
+}
+#add_event_btn{
+    height: 40px;
+    width: 400px;
+    border-radius: 10px;
+    background: linear-gradient(gray , lightblue , blue);
+}
+.card{
+    border: 2px solid rebeccapurple;
+    width: 80%;
+    position: relative;
+    overflow:scroll;
+    height: 440px;
+    border-radius: 10px;
+    background-color: lightblue;
+    box-shadow: 10px 10px 10px;
+    padding-left: 10px;
+}
+#clearbtn{
+    height: 40px;
+    width: 80px;
+    position: relative;
+    right:-90%;
+}
+.event_tile{
+    width: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 150px;
+}
+.eachcard{
+    width: 200px;
+    border: 2px solid red;
+    padding-left: 10px;
+    color: white;
+    animation: eachCard 3s infinite;
+    box-shadow: 10px 10px 10px black;
+    border-radius: 20px;
+}
+@keyframes eachCard{
+    0%{
+        background-color: rgb(5, 211, 19);
+    }
+    50%{
+        background-color: orange;
+    }
+    100%{
+        background-color: blueviolet;
+    }
+    120%{
+        background-color: rgb(5, 211, 19);
+    }
+}
+.cross_btn{
+    position: relative;
+    top: -140px;
+    right: -170px;
+    cursor: pointer;
+}
+.box1_heading{
+    color: darkblue;
+}
+.box2_heading{
+    color: darkblue;
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Smart Event Dashboard</h1>
+    <div class="box">
+        <div class="box1">
+            <h3 class="box1_heading">Add New Event</h3>
+            <form class="input_area" onsubmit="submitEvent(event)">
+                <label>Event Tile: </label>
+                <input type="text" id="event_title" required>
+                <label>Event Date: </label>
+                <input type="date" id="event_date" required>
+                <label>Category: </label>
+                <select id="category" required>
+                    <option>Deffault</option>
+                    <option>Weading</option>
+                    <option>Reception</option>
+                    <option>Lagan</option>
+                </select>
+                <label>Description</label>
+                <textarea id="description" required></textarea>
+                <br>
+                <button id="add_event_btn" type="submit">Add Event</button>
+            </form>
+        </div>
+        <div class="card">
+            <h3 class="box2_heading">My Event</h3>
+            <div class="event_tile">
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
